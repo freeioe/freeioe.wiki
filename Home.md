@@ -1,7 +1,7 @@
 FreeIOE
 ===================
 
-**[FreeIOE](http://freeioe.org)** is an framework for building IOE (Internet Of Everything) gateway device. [Chinese|中文](/README_CN.md)
+**[FreeIOE](http://freeioe.org)** is an framework for building IOE (Internet Of Everything) gateway device. [Chinese|中文](/Home_CN)
 
 
 ## How To Use
