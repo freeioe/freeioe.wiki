@@ -1,7 +1,7 @@
 FreeIOE
 ===================
 
-**[FreeIOE](http://freeioe.org)** 是用于快速构建物联网智能数据网关的开源框架。 [English|英文](/README.md)
+**[FreeIOE](http://freeioe.org)** 是用于快速构建物联网智能数据网关的开源框架。 [English|英文](Home)
 
 
 ## 如何使用
